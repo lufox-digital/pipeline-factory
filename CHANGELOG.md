@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 1.2.0 - 2026-12-30
+
+### Removed
+
+- Symfony 5.0 to 5.3, 6.0 to 6.3 and 7.0 to 7.2 are no longer supported. Supported are Symfony 5.4, 6.4, 7.3 and newer 7.x, and 8.x. A project that keeps one of the removed versions can stay on 1.1.0.
+
+### Changed
+
+- The company Netresearch DTT GmbH is Lufox Digital GmbH now. The author, the licence and the links name the new company; the package name stays `netresearch/pipeline-factory`.
+
 ## 1.1.0 - 2026-02-02
 
 ### Added
